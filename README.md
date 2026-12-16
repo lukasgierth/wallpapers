@@ -18,6 +18,8 @@ used directly as a desktop background or as `stylix.image`.
 - empty collections are ignored
 - no images in the repo root
 
+Image sources and licences: [CREDITS.md](CREDITS.md).
+
 ## Usage as a flake input
 
 ```nix
