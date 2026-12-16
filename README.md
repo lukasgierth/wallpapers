@@ -10,9 +10,8 @@ used directly as a desktop background or as `stylix.image`.
 <collection>/<image>.{png,jpg,jpeg}
 ```
 
-- exactly one level: `charlie-henson/GDWP-795-4K-No-Logo-Image-1.jpg`
-- a collection may hold any number of images (`charlie-henson/` has six,
-  `misc/` has one)
+- exactly one level: `space/heic0910e.jpg`
+- a collection may hold any number of images (`space/` has one)
 - collection names: kebab-case, no spaces or special characters
 - image file names: anything except `"` (it breaks attr/JSON names)
 - empty collections are ignored
@@ -39,7 +38,7 @@ inputs.wallpapers.url = "github:lukasgierth/wallpapers";
 Attribute names with dots need quoting:
 
 ```bash
-nix build '.#wallpapers."charlie-henson"."GDWP-795-4K-No-Logo-Image-1.jpg"' --print-out-paths
+nix build '.#wallpapers.space."heic0910e.jpg"' --print-out-paths
 ```
 
 ### home-manager
@@ -49,7 +48,7 @@ nix build '.#wallpapers."charlie-henson"."GDWP-795-4K-No-Logo-Image-1.jpg"' --pr
 {
   imports = [ inputs.wallpapers.hmModules.wallpapers ];
   # optional: subset instead of all
-  wallpapers.pick = [ "charlie-henson/GDWP-795-4K-No-Logo-Image-1.jpg" ];
+  wallpapers.pick = [ "space/heic0910e.jpg" ];
 }
 ```
 
@@ -68,7 +67,7 @@ still open (see `PLAN.md`).
 ### Stylix
 
 ```nix
-stylix.image = inputs.wallpapers.wallpapers."charlie-henson"."GDWP-795-4K-No-Logo-Image-1.jpg";
+stylix.image = inputs.wallpapers.wallpapers.space."heic0910e.jpg";
 ```
 
 ## Local checks
